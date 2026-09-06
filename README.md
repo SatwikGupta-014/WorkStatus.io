@@ -20,7 +20,7 @@ Work Status Agent is a Python application designed to monitor user activity, det
 ## Installation
 - **Step 1:** Clone the repository from GitHub using the following command:
   ```
-  git clone https://github.com/sakshi13042003/Python-Agent-Project.git
+  git clone https://github.com/SatwikGupta-014/WorkStatus.io.git
   ```
 - **Step 2:** Navigate to the project directory
 
